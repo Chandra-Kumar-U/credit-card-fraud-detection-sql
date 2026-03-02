@@ -1,0 +1,2 @@
+postgresql==15.0
+psycopg2==2.9.9
